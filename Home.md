@@ -1,8 +1,8 @@
-Bem-vindo ao Wiki do Projeto de Plataforma de Apostas Esportivas!
+## Bem-vindo ao Wiki do Projeto de Plataforma de Apostas Esportivas!
 
 Olá, desenvolvedor(a) entusiasta do mundo esportivo! Você está prestes a explorar a central de informações do nosso projeto de plataforma de apostas esportivas. Neste espaço, unimos a empolgação dos esportes com a inovação tecnológica, criando uma plataforma que tem como objetivo transformar a forma como as pessoas interagem com apostas esportivas.
 
-Aqui no Wiki, você encontrará:
+## Aqui no Wiki, você encontrará:
 
 Guia de Configuração e Instalação: Instruções detalhadas para configurar o ambiente de desenvolvimento e começar a trabalhar no projeto.
 
