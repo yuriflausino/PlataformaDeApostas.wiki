@@ -41,4 +41,4 @@ Diagrama de Componentes:
 
 Mostrar como os diversos componentes do sistema, como servidor de apostas, banco de dados, sistema de pagamento, estão interconectados.
 ## Conclusão: 
-Assim como na análise do "Sistema de Cardápio Digital Interativo", a análise detalhada é crucial para o sucesso do desenvolvimento de uma plataforma de apostas esportivas online. Garantir que todos os requisitos sejam claros e que os artefatos estejam bem definidos ajuda a orientar o processo de desenvolvimento e a garantir a satisfação dos usuários finais. Boa sorte com o desenvolvimento da sua plataforma de apostas esportivas!
+A análise detalhada é crucial para o sucesso do desenvolvimento de uma plataforma de apostas esportivas online. Garantir que todos os requisitos sejam claros e que os artefatos estejam bem definidos ajuda a orientar o processo de desenvolvimento e a garantir a satisfação dos usuários finais. Boa sorte com o desenvolvimento da sua plataforma de apostas esportivas!
